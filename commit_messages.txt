@@ -1,0 +1,14 @@
+# 中文提交信息（UTF-8）
+# 按资源分批提交使用下列信息
+
+# 1) 模块与 go.mod
+refactor: 移除 sohu 导入标识，模块改为 gin-web-starter
+
+# 2) 业务代码导入路径与 import 整理
+refactor: 业务代码改用 gin-web-starter 导入并整理 import 顺序
+
+# 3) third_party 内引用
+refactor: third_party 内引用改为 gin-web-starter 路径
+
+# 4) 文档
+docs: 新增 README 说明项目结构、配置与运行方式
